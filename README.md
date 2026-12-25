@@ -1,14 +1,18 @@
 # Hi, I'm Sondos 👋
 
-Control Engineering student (2nd year) from Egypt.
+Second-year Control Engineering student from Egypt,
+interested in electronics, embedded systems and automation.
 
 ## Interests
 - Embedded Systems (Arduino, ESP32)
 - PCB Design (KiCad)
-- Robotics
+- Robotics and Automation
 
 ## Currently learning
 PCB design and embedded programming.
+
+## Volunteering
+- **IEEE Robotics and Automation Society (RAS)** | Member
 <!--
 **sondosazeaima/sondosazeaima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
